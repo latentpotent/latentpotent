@@ -1,0 +1,23 @@
+query Profile($login: String!, $endCursor: String) {
+  user(login: $login) {
+    login
+    createdAt
+    repositories(first: 100, after: $endCursor, ownerAffiliations: [OWNER], privacy: PUBLIC) {
+      pageInfo { hasNextPage endCursor }
+      nodes {
+        name
+        isFork
+        languages(first: 100, orderBy: {field: SIZE, direction: DESC}) {
+          totalSize
+          edges { size node { name } }
+        }
+      }
+    }
+    contributionsCollection {
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date weekday contributionLevel } }
+      }
+    }
+  }
+}

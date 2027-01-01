@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 160" width="436" height="160" role="img" aria-labelledby="title">
+<title id="title">Kiaf_SKKU · Shell. Running ALICE data analysis in parallel on a cluster with HTCondor.</title>
+<style>
+:root {
+  --panel:#f9fafb; --line:#d1d9e0; --ink:#1f2328; --body:#3d4752; --muted:#59636e;
+  --accent:#087076; --idle:#e5eaf0; --l1:#aceebb; --l2:#4ac26b; --l3:#239a47; --l4:#116329;
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --panel:#101419; --line:#30363d; --ink:#f0f6fc; --body:#c7d0da; --muted:#9ea9b5;
+    --accent:#6cdece; --idle:#222a33; --l1:#19533b; --l2:#217f47; --l3:#32ac58; --l4:#57db70;
+  }
+}
+text {font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; fill:var(--body)}
+.stat {font-size:30px; font-weight:650; letter-spacing:-.7px; fill:var(--ink)}
+.label {font-size:12px; letter-spacing:.55px; font-weight:550; fill:var(--muted)}
+.title {font-size:19px; font-weight:650; fill:var(--ink)}
+.name {font-size:18px; font-weight:650; fill:var(--accent)}
+.description {font-size:16px}
+.small {font-size:13px; fill:var(--muted)}
+.badge {font-size:13px; font-weight:550; fill:currentColor}
+.card {fill:var(--panel); stroke:var(--line)}
+.icon {stroke:var(--muted); stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; fill:none}
+.c0 {color:#175ea3} @media (prefers-color-scheme:dark) {.c0 {color:#71b5ff}}
+.c1 {color:#ad284d} @media (prefers-color-scheme:dark) {.c1 {color:#ff8098}}
+.c2 {color:#1a7138} @media (prefers-color-scheme:dark) {.c2 {color:#8cdb9f}}
+.c3 {color:#865900} @media (prefers-color-scheme:dark) {.c3 {color:#f5cb65}}
+.c4 {color:#6741ab} @media (prefers-color-scheme:dark) {.c4 {color:#be9cff}}
+.c5 {color:#086860} @media (prefers-color-scheme:dark) {.c5 {color:#78ded4}}
+.c6 {color:#6741ab} @media (prefers-color-scheme:dark) {.c6 {color:#be9cff}}
+</style>
+<rect class="card" x="0.5" y="0.5" width="435" height="149" rx="9"/>
+<path class="icon" transform="translate(18 18) scale(0.7500)" d="M2 7V6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM3 10H21"/>
+<text x="46" y="33" class="name" text-anchor="start">Kiaf_SKKU</text>
+<g class="c2" transform="translate(345 14)">
+<rect width="73" height="26" rx="13" fill="currentColor" fill-opacity=".09" stroke="currentColor" stroke-opacity=".27"/>
+<circle cx="14" cy="13" r="4" fill="currentColor"/>
+<text x="25" y="17.5" class="badge" text-anchor="start">Shell</text>
+</g>
+<text x="18" y="65" class="description" text-anchor="start">Running ALICE data analysis in parallel</text>
+<text x="18" y="86" class="description" text-anchor="start">on a cluster with HTCondor.</text>
+<g style="color:var(--accent)">
+<g class="" transform="translate(18 106)">
+<rect width="136" height="26" rx="13" fill="currentColor" fill-opacity=".09" stroke="currentColor" stroke-opacity=".27"/>
+<text x="68.0" y="17.5" class="badge" text-anchor="middle">batch processing</text>
+</g>
+<g class="" transform="translate(162 106)">
+<rect width="80" height="26" rx="13" fill="currentColor" fill-opacity=".09" stroke="currentColor" stroke-opacity=".27"/>
+<text x="40.0" y="17.5" class="badge" text-anchor="middle">HTCondor</text>
+</g>
+</g>
+<path class="icon" transform="translate(397 111) scale(0.7083)" d="M5 19L19 5M6 5h13v13"/>
+</svg>
