@@ -13,11 +13,5 @@ query Profile($login: String!, $endCursor: String) {
         }
       }
     }
-    contributionsCollection {
-      contributionCalendar {
-        totalContributions
-        weeks { contributionDays { date weekday contributionLevel } }
-      }
-    }
   }
 }

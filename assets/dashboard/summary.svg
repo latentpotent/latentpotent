@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 374" width="888" height="374" role="img" aria-labelledby="title">
+<title id="title">Dongguk Kim · ML Engineer · Recommender Systems &amp; AdTech. Joined 2024. 6 public repositories. Tools include Python, C++, Shell, CMake, ROOT, HTCondor. 10 languages, 8.5 MB across 4 public code repositories excluding forks and the profile. C++ 83.1%, Python 12.6%, Shell 1.6%, CMake 1.0%, Other 1.6%.</title>
+<style>
+:root {
+  --panel:#f7fbfb; --line:#c3dcde; --ink:#15262a; --body:#34494f; --muted:#48646a;
+  --accent:#087076; --outline:#49666c; --badge:#233d44;
+}
+@media (prefers-color-scheme:dark) {
+  :root {
+    --panel:#10181d; --line:#2b444a; --ink:#eff8f8; --body:#c4d6d9; --muted:#a0b9be;
+    --accent:#85CED1; --outline:#10181d; --badge:#e1eff1;
+  }
+}
+text {font:16px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; fill:var(--body)}
+.stat {font-size:30px; font-weight:650; letter-spacing:-.7px; fill:var(--ink)}
+.label {font-size:13px; letter-spacing:.45px; font-weight:550; fill:var(--muted)}
+.title {font-size:19px; font-weight:650; fill:var(--ink)}
+.small {font-size:14px; fill:var(--muted)}
+.badge {font-size:14px; font-weight:550; fill:var(--badge)}
+.card {fill:var(--panel); stroke:var(--line)}
+.icon {stroke:var(--accent); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; fill:none}
+.dot {fill:currentColor; stroke:var(--outline); stroke-width:.65}
+</style>
+<rect class="card" x="0.5" y="0.5" width="209" height="105" rx="9"/>
+<path class="icon" transform="translate(95 12) scale(0.8333)" d="M5 18V5a2 2 0 0 1 2-2h12v13H7a2 2 0 0 0 0 4h12v-4M8.5 6.5v6"/>
+<text x="105" y="64" class="stat" text-anchor="middle">6</text>
+<text x="105" y="89" class="label" text-anchor="middle">PUBLIC REPOS</text>
+<rect class="card" x="226.5" y="0.5" width="209" height="105" rx="9"/>
+<path class="icon" transform="translate(321 12) scale(0.8333)" d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/>
+<text x="331" y="64" class="stat" text-anchor="middle">10</text>
+<text x="331" y="89" class="label" text-anchor="middle">LANGUAGES</text>
+<rect class="card" x="452.5" y="0.5" width="209" height="105" rx="9"/>
+<path class="icon" transform="translate(547 12) scale(0.8333)" d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/>
+<text x="557" y="64" class="stat" text-anchor="middle">8.5 MB</text>
+<text x="557" y="89" class="label" text-anchor="middle">CODE SIZE</text>
+<rect class="card" x="678.5" y="0.5" width="209" height="105" rx="9"/>
+<path class="icon" transform="translate(773 12) scale(0.8333)" d="M6 5h12a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3M8 3v4M16 3v4M3 10h18M8 15h1M13 15h1"/>
+<text x="783" y="64" class="stat" text-anchor="middle">2024</text>
+<text x="783" y="89" class="label" text-anchor="middle">JOINED</text>
+<path class="icon" transform="translate(1 131) scale(0.8333)" d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/>
+<text x="30" y="148" class="title" text-anchor="start">Tech stack &amp; languages</text>
+<rect class="card" x="0.5" y="166.5" width="435" height="207" rx="9"/>
+<text x="20" y="200" class="title" text-anchor="start">ML Engineer</text>
+<text x="20" y="226" class="" text-anchor="start">Recommender Systems &amp; AdTech</text>
+<text x="20" y="265" class="label" text-anchor="start">CORE TECHNOLOGIES</text>
+<g color="#84a5d5" transform="translate(20 281)">
+<rect width="90" height="28" rx="14" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-opacity=".52"/>
+<circle class="dot" cx="14" cy="14" r="4.5"/>
+<text x="25" y="19" class="badge" text-anchor="start">Python</text>
+</g>
+<g color="#85CED1" transform="translate(119 281)">
+<rect width="68" height="28" rx="14" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-opacity=".52"/>
+<circle class="dot" cx="14" cy="14" r="4.5"/>
+<text x="25" y="19" class="badge" text-anchor="start">C++</text>
+</g>
+<g color="#a9cfaa" transform="translate(196 281)">
+<rect width="75" height="28" rx="14" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-opacity=".52"/>
+<circle class="dot" cx="14" cy="14" r="4.5"/>
+<text x="25" y="19" class="badge" text-anchor="start">Shell</text>
+</g>
+<g color="#e3c397" transform="translate(20 318)">
+<rect width="87" height="28" rx="14" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-opacity=".52"/>
+<circle class="dot" cx="14" cy="14" r="4.5"/>
+<text x="25" y="19" class="badge" text-anchor="start">CMake</text>
+</g>
+<g color="#c8b2dc" transform="translate(116 318)">
+<rect width="78" height="28" rx="14" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-opacity=".52"/>
+<circle class="dot" cx="14" cy="14" r="4.5"/>
+<text x="25" y="19" class="badge" text-anchor="start">ROOT</text>
+</g>
+<g color="#97c5e3" transform="translate(203 318)">
+<rect width="105" height="28" rx="14" fill="currentColor" fill-opacity=".12" stroke="currentColor" stroke-opacity=".52"/>
+<circle class="dot" cx="14" cy="14" r="4.5"/>
+<text x="25" y="19" class="badge" text-anchor="start">HTCondor</text>
+</g>
+<rect class="card" x="452.5" y="166.5" width="435" height="207" rx="9"/>
+<circle cx="538" cy="255" r="60" fill="none" stroke="var(--outline)" stroke-width="21.5"/>
+<g color="#85CED1">
+<circle cx="538" cy="255" r="60" pathLength="100" fill="none" stroke="currentColor" stroke-width="20" stroke-dasharray="83.142936 100" stroke-dashoffset="0.000000" transform="rotate(-90 538 255)"/>
+<circle class="dot" cx="635" cy="199.0" r="5"/></g>
+<text x="649" y="204.0" class="" text-anchor="start">C++</text>
+<text x="868" y="204.0" class="" text-anchor="end">83.1%</text>
+<g color="#84a5d5">
+<circle cx="538" cy="255" r="60" pathLength="100" fill="none" stroke="currentColor" stroke-width="20" stroke-dasharray="12.596706 100" stroke-dashoffset="-83.142936" transform="rotate(-90 538 255)"/>
+<circle class="dot" cx="635" cy="227.0" r="5"/></g>
+<text x="649" y="232.0" class="" text-anchor="start">Python</text>
+<text x="868" y="232.0" class="" text-anchor="end">12.6%</text>
+<g color="#a9cfaa">
+<circle cx="538" cy="255" r="60" pathLength="100" fill="none" stroke="currentColor" stroke-width="20" stroke-dasharray="1.638165 100" stroke-dashoffset="-95.739642" transform="rotate(-90 538 255)"/>
+<circle class="dot" cx="635" cy="255.0" r="5"/></g>
+<text x="649" y="260.0" class="" text-anchor="start">Shell</text>
+<text x="868" y="260.0" class="" text-anchor="end">1.6%</text>
+<g color="#e3c397">
+<circle cx="538" cy="255" r="60" pathLength="100" fill="none" stroke="currentColor" stroke-width="20" stroke-dasharray="1.013096 100" stroke-dashoffset="-97.377808" transform="rotate(-90 538 255)"/>
+<circle class="dot" cx="635" cy="283.0" r="5"/></g>
+<text x="649" y="288.0" class="" text-anchor="start">CMake</text>
+<text x="868" y="288.0" class="" text-anchor="end">1.0%</text>
+<g color="#9aabb9">
+<circle cx="538" cy="255" r="60" pathLength="100" fill="none" stroke="currentColor" stroke-width="20" stroke-dasharray="1.609096 100" stroke-dashoffset="-98.390904" transform="rotate(-90 538 255)"/>
+<circle class="dot" cx="635" cy="311.0" r="5"/></g>
+<text x="649" y="316.0" class="" text-anchor="start">Other</text>
+<text x="868" y="316.0" class="" text-anchor="end">1.6%</text>
+<text x="538" y="260" class="small" text-anchor="middle">4 repos</text>
+<text x="472" y="356" class="small" text-anchor="start">By code size · Excludes forks and profile repo</text>
+</svg>
