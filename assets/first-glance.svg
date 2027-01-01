@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 812 84" width="1160" height="120" role="img" aria-labelledby="title">
+  <title id="title">Three rows of gray squares with one aqua square framed in the middle row.</title>
+  <style>
+    .cell { fill: #e4e8ec; }
+    .frame { stroke: #087076; }
+    @media (prefers-color-scheme: dark) {
+      .cell { fill: #2b333d; }
+      .frame { stroke: #b0e9ed; }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect class="cell" x="4" y="4" width="20" height="20" rx="3"/>
+    </pattern>
+  </defs>
+  <rect width="812" height="84" fill="url(#grid)"/>
+  <g transform="translate(504 28)">
+    <rect x="4" y="4" width="20" height="20" rx="3" fill="#85ced1"/>
+    <path class="frame" d="M7 0H0V7 M21 0H28V7 M28 21V28H21 M0 21V28H7" fill="none" stroke-width="2.5"/>
+  </g>
+</svg>
